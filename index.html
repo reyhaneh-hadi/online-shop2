@@ -1,0 +1,1257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style/bootstrap.min.css">
+    <link rel="stylesheet" href="./style/all.css">
+    <link rel="stylesheet" href="./style/owl.carousel.min.css">
+    <link rel="stylesheet" href="./style/owl.theme.default.min.css">
+    <link rel="stylesheet" href="./style/custom.css">
+    <title>پروژه نهایی فروشگاه آنلاین شاپ </title>
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <nav>
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-12 d-flex justify-content-between">
+                    <div class="navbar-right d-flex ">
+                        <a href="index.html">
+                            <img src="./image/logo.png" />
+                        </a>
+                        <ul class="nav align-items-center pe-3 pt-3 d-md-flex d-none">
+                            <li class="nav-item line_hover">
+                                <a class="nav-link active" aria-current="page" href="#"> خانه </a>
+                            </li>
+                            <li class="nav-item line_hover">
+                                <a class="nav-link" href="#"> دسته بندی محصولات</a>
+                            </li>
+                            <li class="nav-item line_hover">
+                                <a class="nav-link" href="#"> ژورنال </a>
+                            </li>
+                            <li class="nav-item line_hover">
+                                <a class="nav-link" href="#"> درباره ما </a>
+                            </li>
+                        </ul>
+
+                    </div>
+                    <div class="navbar-left d-flex">
+                        <ul class="nav align-items-center pt-3">
+                            <li class="nav-item d-sm-flex d-none">
+                                <a class="nav-link active" aria-current="page" href="#">
+                                    <i class="fa-solid fa-magnifying-glass"></i>
+                                </a>
+                            </li>
+                            <li class="nav-item d-sm-flex d-none">
+                                <a class="nav-link" href="#">
+                                    <i class="fa-solid fa-user"></i>
+                                </a>
+                            </li>
+                            <li class="nav-item d-sm-flex d-none">
+                                <a class="nav-link" href="#">
+                                    <i class="fa-regular fa-heart"></i>
+                                </a>
+                            </li>
+                            <button type="button" class="btn position-relative d-sm-flex d-none btn_badge">
+                                <i class="fa-solid fa-bag-shopping shop_icon"></i>
+                                <span
+                                    class="position-absolute top-0 start-100 translate-middle badge rounded-pill btn_badge_circle">
+                                    3
+                                </span>
+                            </button>
+                            <li class="nav-item d-flex d-md-none">
+                                <a class="nav-link" data-bs-toggle="offcanvas" href="#offcanvasExample"
+                                    aria-controls="offcanvasExample">
+                                    <i class="fa-solid fa-bars"></i>
+                                </a>
+                                <!-- OFFCANVAS -->
+                                <div class="offcanvas offcanvas-md offcanvas-end " tabindex="-1" id="offcanvasExample"
+                                    aria-labelledby="offcanvasExampleLabel">
+                                    <!-- X Button -->
+                                    <div class="offcanvas-header ">
+                                        <h5 class="offcanvas-title" id="offcanvasExampleLabel">
+                                            منو </h5>
+                                        <button type="button" class="btn-close" style="margin-right: 320px;"
+                                            data-bs-dismiss="offcanvas" aria-label="Close"></button> <!--Margin Added-->
+                                    </div>
+                                    <div class="offcanvas-body">
+                                        <ul class="nav flex-column pe-0">
+                                            <li class="nav-item">
+                                                <a class="nav-link active" aria-current="page" href="#"> خانه </a>
+                                                <hr class="my-1">
+                                            </li>
+                                            <li class="nav-item">
+                                                <a class="nav-link" href="#"> دسته بندی محصولات</a>
+                                                <hr class="my-1">
+                                            </li>
+                                            <li class="nav-item">
+                                                <a class="nav-link" href="#"> ژورنال</a>
+                                                <hr class="my-1">
+                                            </li>
+                                            <li class="nav-item">
+                                                <a class="nav-link" href="#"> درباره ما</a>
+                                                <hr class="my-1">
+                                            </li>
+                                        </ul>
+                                        <!-------------- icons --------------->
+                                        <ul class="nav d-flex justify-content-around d-sm-none pt-2 px-0 ">
+                                            <!--Padding Added-->
+                                            <li class="nav-item ">
+                                                <a class="nav-link active" aria-current="page" href="#">
+                                                    <i class="fa-solid fa-magnifying-glass"></i>
+                                                </a>
+                                            </li>
+                                            <li class="nav-item ">
+                                                <a class="nav-link" href="#">
+                                                    <i class="fa-solid fa-user"></i>
+                                                </a>
+                                            </li>
+                                            <li class="nav-item ">
+                                                <a class="nav-link" href="#">
+                                                    <i class="fa-regular fa-heart"></i>
+                                                </a>
+                                            </li>
+                                            <button type="button" class="btn position-relative nav-item btn_badge">
+                                                <i class="fa-solid fa-bag-shopping shop_icon"></i>
+                                                <span
+                                                    class="position-absolute top-0 start-100 translate-middle badge rounded-pill btn_badge_circle">
+                                                    3
+                                                </span>
+                                            </button>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HEADER -->
+    <header class="position-relative">
+        <div class="socials">
+            <span>مارا را دنبال کنید</span>
+            <ul>
+                <li>
+                    <a href="#">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fa-brands fa-pinterest"></i>
+                    </a>
+                </li>
+
+            </ul>
+        </div>
+        <div class="container-fluid">
+            <div class="row justify-content-center">
+                <div class="col-lg-11">
+                    <div class="carousel_wrapper">
+                        <div id="carouselExampleDark" class="carousel carousel-dark slide">
+                            <div class="carousel-inner slider-container">
+                                <!-- 1 -->
+                                <div class="carousel-item active" data-bs-interval="10000">
+                                    <div class="slider-image-wrapper slides">
+                                        <div class="slide" style="background-image: url(./image/men_header.png);">
+                                        </div>
+                                    </div>
+                                    <div class="carousel-caption d-none d-sm-block">
+                                        <h3>محصولات جدید زمستانه</h3>
+                                        <p>انواع ژاکت و پلیور مردانه</p>
+                                        <a href="#" class="line_hover_active">مشاهده محصولات</a>
+                                    </div>
+                                </div>
+                                <!-- 2 -->
+                                <div class="carousel-item " data-bs-interval="10000">
+                                    <div class="slider-image-wrapper slides">
+                                        <div class="slide" style="background-image: url(./image/women_header.png);">
+                                        </div>
+                                    </div>
+                                    <div class="carousel-caption d-none d-sm-block">
+                                        <h3>محصولات جدید زمستانه</h3>
+                                        <p>انواع ژاکت و پلیور زنانه</p>
+                                        <a href="#" class="line_hover_active">مشاهده محصولات</a>
+                                    </div>
+                                </div>
+                                <!-- 3 -->
+                                <div class="carousel-item " data-bs-interval="10000">
+                                    <div class="slider-image-wrapper slides">
+                                        <div class="slide" style="background-image: url(./image/kids_header.png);">
+                                        </div>
+                                    </div>
+                                    <div class="carousel-caption d-none d-sm-block">
+                                        <h3>محصولات جدید زمستانه</h3>
+                                        <p>انواع پوشاک بچگانه</p>
+                                        <a href="#" class="line_hover_active">مشاهده محصولات</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="buttons">
+                            <button class="btn_hover btn_hover_next" type="button" data-bs-target="#carouselExampleDark"
+                                data-bs-slide="next"> بعدی ‌‌‌‌‌‌‌‌‌‌</button>
+                            <button class="btn_hover btn_hover_prev" type="button" data-bs-target="#carouselExampleDark"
+                                data-bs-slide="prev">قبلی</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- PRODUCTS -->
+    <section id="products" class="background_kerem">
+        <div class="container pt-5 pb-5">
+            <div class="row">
+                <div class="col-12">
+                    <h3 class="text-center">جدیدترین ترین محصولات</h3>
+                </div>
+                <div class="col-12">
+                    <ul class="list-inline text-center pe-0 ">
+                        <li class="list-inline-item me-0 ms-2">
+                            <a href="#" class="line_hover_active pb-1">زنــانـه</a>
+                        </li>
+                        <li class="list-inline-item me-0 ms-2">
+                            <a href="#" class="line_hover_active pb-1">مــردانـه </a>
+                        </li>
+                        <li class="list-inline-item me-0 ms-2">
+                            <a href="#" class="line_hover_active pb-1">بـچـگـانـه</a>
+                        </li>
+                        <li class="list-inline-item">
+                            <a href="#" class="line_hover_active pb-1">هــمـه </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row">
+                <!-- PRODUCT CARD 1 -->
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="products_card">
+                        <div class="products_card_img_wrapper">
+                            <a href="#">
+                                <div class="products_card_img mt-2 img_label"
+                                    style="background-image: url('./image/men01.webp');">
+                                    <div class="top-left">جدید</div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="product_text mt-2">
+                            <div class="d-flex justify-content-between mb-1">
+                                <a href="#" class="for_gray">لباس فصل</a>
+                            </div>
+                            <h6>نمونه لباس</h6>
+                            <div class="off_price">
+                                <del class="ms-3">1,150,000 تومان</del>
+                                <span>1,000,000 تومان</span>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUCT CARD 2 -->
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div id="carouselExampleFade" class="carousel slide carousel-dark">
+                        <div class="carousel-inner products_card product_card_hover">
+                            <div class="img_label">
+                                <div class="carousel-item active products_card_img mt-2">
+
+                                    <a href="#">
+                                        <img src="./image/wmn07.webp" class="d-block w-100">
+                                    </a>
+                                    <div class="centered">
+                                        <a href="#"><i class="fa-regular fa-heart"></i></a>
+                                        <a href="#"><i class="fa-regular fa-eye"></i></a>
+                                        <a href="#"><i class="fa-solid fa-bag-shopping product_shop_icon"></i></a>
+                                    </div>
+                                </div>
+                                <div class="carousel-item products_card_img mt-2">
+                                    <a href="#">
+                                        <img src="./image/wmn08.webp" class="d-block w-100">
+                                    </a>
+                                    <div class="centered">
+                                        <a href="#"><i class="fa-regular fa-heart"></i></a>
+                                        <a href="#"><i class="fa-regular fa-eye"></i></a>
+                                        <a href="#"><i class=" fa-solid fa-bag-shopping product_shop_icon "></i></a>
+                                    </div>
+                                </div>
+                                <div class="carousel-item products_card_img mt-2">
+                                    <a href="#">
+                                        <img src="./image/wmn09.jpg" class="d-block w-100">
+                                    </a>
+                                    <div class="centered">
+                                        <a href="#"><i class="fa-regular fa-heart"></i></a>
+                                        <a href="#"><i class="fa-regular fa-eye"></i></a>
+                                        <a href="#"><i class="fa-solid fa-bag-shopping product_shop_icon"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev " type="button" data-bs-target="#carouselExampleFade"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                        <div class="product_text mt-2 text_card_2">
+                            <div class="d-flex justify-content-between mb-1">
+                                <a href="#" class="for_gray">لباس فصل</a>
+                            </div>
+                            <h6>نمونه لباس</h6>
+                            <span class="products_card_price">1,200,000 تومان</span>
+
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUCT CARD 3 -->
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div id="carouselExampleIndicators" class="carousel slide carousel-fade">
+                        <div class="carousel-inner product_card_hover">
+                            <div class="carousel-item active">
+                                <a href="#">
+                                    <img src="image/men_slider_black.webp" class="d-block w-100">
+                                </a>
+                            </div>
+                            <div class="carousel-item">
+                                <a href="#">
+                                    <img src="image/men_slider_Cornstalk.webp" class="d-block w-100">
+                                </a>
+                            </div>
+                            <div class="carousel-item">
+                                <a href="#">
+                                    <img src="image/men_slider_Triton.webp" class="d-block w-100">
+                                </a>
+                            </div>
+                            <div class="top-right">-67%</div>
+                        </div>
+                        <div class="product_text mt-2 text_card_3">
+                            <div class="d-flex justify-content-between mb-1">
+                                <a href="#" class="for_gray">لباس فصل</a>
+                            </div>
+                            <h6>نمونه لباس</h6>
+                            <span class="products_card_price">1,200,000 تومان</span>
+
+                            <div class="btn_wrapper">
+                                <div class="carousel-indicators btn_card3">
+                                    <button type="button" data-bs-target="#carouselExampleIndicators"
+                                        data-bs-slide-to="0" class="active" aria-current="true"
+                                        aria-label="Slide 1"></button>
+                                    <button type="button" data-bs-target="#carouselExampleIndicators"
+                                        data-bs-slide-to="1" aria-label="Slide 2"></button>
+                                    <button type="button" data-bs-target="#carouselExampleIndicators"
+                                        data-bs-slide-to="2" aria-label="Slide 3"></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUCT CARD 4 -->
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="products_card">
+                        <div class="products_card_img_wrapper">
+                            <a href="#">
+                                <div class="products_card_img mt-2"
+                                    style="background-image: url('./image/wmn14.webp');">
+                                </div>
+                            </a>
+                        </div>
+                        <div class="product_text mt-2">
+                            <div class="d-flex justify-content-between mb-1">
+                                <a href="#" class="for_gray">لباس فصل</a>
+                            </div>
+                            <h6>نمونه لباس</h6>
+                            <span class="products_card_price">1,200,000 تومان</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUCT CARD 5 -->
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="products_card">
+                        <div class="products_card_img_wrapper">
+                            <a href="#">
+                                <div class="products_card_img mt-2 "
+                                    style="background-image: url('./image/men16.webp');">
+
+                                </div>
+                            </a>
+                        </div>
+                        <div class="product_text mt-2">
+                            <div class="d-flex justify-content-between mb-1">
+                                <a href="#" class="for_gray">لباس فصل</a>
+                            </div>
+                            <h6>نمونه لباس</h6>
+                            <div class="off_price">
+                                <del class="ms-3">1,150,000 تومان</del>
+                                <span>1,000,000 تومان</span>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUCT CARD 6 -->
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="products_card">
+                        <div class="products_card_img_wrapper">
+                            <a href="#">
+                                <div class="products_card_img mt-2"
+                                    style="background-image: url('./image/wmn05.webp');">
+                                </div>
+                            </a>
+                        </div>
+                        <div class="product_text mt-2">
+                            <div class="d-flex justify-content-between mb-1">
+                                <a href="#" class="for_gray">لباس فصل</a>
+                            </div>
+                            <h6>نمونه لباس</h6>
+                            <span class="products_card_price">1,200,000 تومان</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUCT CARD 7 -->
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="products_card">
+                        <div class="products_card_img_wrapper">
+                            <a href="#">
+                                <div class="products_card_img mt-2" style="background-image: url('./image/men05.webp')">
+                                </div>
+                            </a>
+                        </div>
+                        <div class="product_text mt-2">
+                            <div class="d-flex justify-content-between mb-1">
+                                <a href="#" class="for_gray">لباس فصل</a>
+                            </div>
+                            <h6>نمونه لباس</h6>
+                            <span class="products_card_price">1,200,000 تومان</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUCT CARD 8 -->
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="products_card">
+                        <div class="products_card_img_wrapper">
+                            <a href="#">
+                                <div class="products_card_img mt-2 img_label"
+                                    style="background-image: url('./image/wmn09.jpg');">
+                                    <div id="black_label" class="top-left">ویژه</div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="product_text mt-2">
+                            <div class="d-flex justify-content-between mb-1">
+                                <a href="#" class="for_gray">لباس فصل</a>
+                            </div>
+                            <h6>نمونه لباس</h6>
+                            <span class="products_card_price">1,200,000 تومان</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- SEE MORE -->
+            <div class="row">
+                <div class="col-12">
+                    <div class="see_more text-center mt-4">
+                        <a href="#" class="line_hover_active">مشاهده محصولات بیشتر</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section id="categories" class="background_kerem">
+        <div class="container">
+            <div class="row custom-row d-flex flex-wrap">
+                <div class="col-md-6 col-custom">
+
+                    <div class="category_wrapper top_right p-3">
+                        <div class="overlay">
+                            <div class="category_img"></div>
+                            <div class="categories_txt">
+                                <span>جدید ترین</span>
+                                <h2>لبــاس مردانه</h2>
+                                <a href="#" class="line_hover_active">موجود در فروشگاه</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="category_wrapper bottom_right p-3">
+                        <div class="overlay">
+                            <div class="category_img"></div>
+                            <div class="categories_txt">
+                                <span>جدید ترین</span>
+                                <h2>کیف و کوله پشتی</h2>
+                                <a href="#" class="line_hover_active">موجود در فروشگاه</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-custom">
+                    <div class="category_wrapper top_left p-3">
+                        <div class="overlay">
+                            <div class="category_img"></div>
+                            <div class="categories_txt">
+                                <span>جدید ترین</span>
+                                <h2>لبـاس زنانه</h2>
+                                <a href="#" class="line_hover_active">موجود در فروشگاه</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="category_wrapper bottom_left p-3">
+                        <div class="overlay">
+                            <div class="category_img"></div>
+                            <div class="categories_txt">
+                                <span>جدید ترین</span>
+                                <h2>کفش‌ و پوتین</h2>
+                                <a href="#" class="line_hover_active">موجود در فروشگاه</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIAL  -->
+    <section id="testimonial">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div id="testimonialCarousel" class="carousel carousel-dark slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active text-center">
+                                <h2 class="text-center">تجربه مشتریان</h2>
+                                <p class="text-center">
+                                    لورم ایپسوم متن ساختگی
+                                    با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.
+                                    چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است.
+                                    برای شرایط فعلی تکنولوژی مورد نیاز و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی
+                                    می باشد.
+                                </p>
+                                <span class="d-block mb-3 text-center">سارا احمدی، 07 اردیبهشت 1403</span>
+                                <img src="image/testimon_wmn01.png" class="rounded-circle">
+                            </div>
+                            <div class="carousel-item text-center">
+                                <h2 class="text-center">رضایت مشتری</h2>
+                                <p class="text-center">لورم ایپسوم متن ساختگی
+                                    با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.
+                                    چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است.
+                                    برای شرایط فعلی تکنولوژی مورد نیاز و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی
+                                    می باشد.</p>
+                                <span class="d-block mb-3 text-center">محمد رضایی، 15 مهر 1403</span>
+                                <img src="image/testimon_men01.png" class="rounded-circle">
+                            </div>
+                            <div class="carousel-item text-center">
+                                <h2 class="text-center">کیفیت خدمات</h2>
+                                <p class="text-center">لورم ایپسوم متن ساختگی
+                                    با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.
+                                    چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است.
+                                    برای شرایط فعلی تکنولوژی مورد نیاز و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی
+                                    می باشد.</p>
+                                <span class="d-block mb-3 text-center">لیلا کاظمی، 20 تیر 1403</span>
+                                <img src="image/testimon_men02.png" class="rounded-circle">
+                            </div>
+                            <div class="carousel-item text-center">
+                                <h2 class="text-center">پشتیبانی عالی</h2>
+                                <p class="text-center">لورم ایپسوم متن ساختگی
+                                    با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.
+                                    چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است.
+                                    برای شرایط فعلی تکنولوژی مورد نیاز و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی
+                                    می باشد.</p>
+                                <span class="d-block mb-3 text-center">امیر محمودی، 05 بهمن 1403</span>
+                                <img src="image/testimon_wmn02.png" class="rounded-circle">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev d-none d-md-block" type="button"
+                            data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        </button>
+                        <button class="carousel-control-next d-none d-md-block" type="button"
+                            data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        </button>
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0"
+                                class="active"></button>
+                            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1"></button>
+                            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2"></button>
+                            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="3"></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COLLECTION -->
+    <section id="collection" class="background_kerem">
+        <div class=" container">
+            <div class="col-12">
+                <h3 class="text-center mb-4">مجموعه لباس‌های فصل</h3>
+            </div>
+            <div class="row g-4">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="collection_card">
+                        <!-- SPRING COLLECTION -->
+                        <div class="carousel-inner carousel-fade" data-bs-ride="carousel">
+                            <div class="carousel-item active" data-bs-interval="4000">
+                                <a href="#">
+                                    <img src="image/spring_01.webp" class="d-block w-100">
+                                </a>
+                            </div>
+                            <div class="carousel-item" data-bs-interval="4000">
+                                <a href="#">
+                                    <img src="image/spring_02.webp" class="d-block w-100">
+                                </a>
+                            </div>
+                            <div class="carousel-item" data-bs-interval="4000">
+                                <a href="#">
+                                    <img src="image/spring_03.webp" class="d-block w-100">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="Collection_text">
+                            <span>فصل</span>
+                            <h6>سری لباس های بهار </h6>
+                            <a href="#" class="line_hover_active"> مشاهده </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="collection_card ">
+                        <!-- SUMMER COLLECTION -->
+                        <div class="carousel-inner carousel-fade" data-bs-ride="carousel">
+                            <div class="carousel-item active" data-bs-interval="4000">
+                                <a href="#">
+                                    <img src="image/summer_01.webp" class="d-block w-100">
+                                </a>
+                            </div>
+                            <div class="carousel-item" data-bs-interval="4000">
+                                <a href="#">
+                                    <img src="image/summer_02.webp" class="d-block w-100">
+                                </a>
+                            </div>
+                            <div class="carousel-item" data-bs-interval="4000">
+                                <a href="#">
+                                    <img src="image/summer_03.webp" class="d-block w-100">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="Collection_text">
+                            <span>فصل</span>
+                            <h6>سری لباس های تابستان </h6>
+                            <a href="#" class="line_hover_active"> مشاهده </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="collection_card position-relative">
+                        <!-- FALL COLLECTION -->
+                        <div class="carousel-inner carousel-fade" data-bs-ride="carousel">
+                            <div class="carousel-item active" data-bs-interval="4000">
+                                <a href="#">
+                                    <img src="image/fall_01.webp" class="d-block w-100">
+                                </a>
+                            </div>
+                            <div class="carousel-item" data-bs-interval="4000">
+                                <a href="#">
+                                    <img src="image/fall_02.webp" class="d-block w-100">
+                                </a>
+                            </div>
+                            <div class="carousel-item" data-bs-interval="4000">
+                                <a href="#">
+                                    <img src="image/fall_03.png" class="d-block w-100">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="top-right">-67%</div>
+                        <div class="Collection_text">
+                            <span>فصل</span>
+                            <h6>سری لباس های پاییز </h6>
+                            <a href="#" class="line_hover_active"> مشاهده </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="collection_card">
+                        <!-- WINTER COLLECTION -->
+                        <div class="carousel-inner carousel-fade" data-bs-ride="carousel">
+                            <div class="carousel-item active" data-bs-interval="4000">
+                                <a href="#">
+                                    <img src="image/winter_01.webp" class="d-block w-100">
+                                </a>
+                            </div>
+                            <div class="carousel-item" data-bs-interval="4000">
+                                <a href="#">
+                                    <img src="image/winter_02.webp" class="d-block w-100">
+                                </a>
+                            </div>
+                            <div class="carousel-item" data-bs-interval="4000">
+                                <a href="#">
+                                    <img src="image/winter_03.webp" class="d-block w-100">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="Collection_text">
+                            <span>فصل</span>
+                            <h6>سری لباس های زمستان </h6>
+                            <a href="#" class="line_hover_active"> مشاهده </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACCESSORIES -->
+    <section id="accesories">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h3 class="text-center">محصولات ویژه</h3>
+                </div>
+                <div class="col-12">
+                    <div class="owl-carousel owl-theme ">
+                        <div class="accessory_card">
+                            <div class="accessory_card_img_wrapper">
+                                <a href="#">
+                                    <div class="accessory_card_img mt-2"
+                                        style="background-image: url('./image/black_belt.webp');">
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="accessory_text">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <a href="#" class="for_gray">اکسسوری</a>
+                                </div>
+                                <h6>کمربند چرم</h6>
+                                <span class="accessory_card_price">4,500,000 تومان</span>
+                            </div>
+                        </div>
+                        <div class="accessory_card">
+                            <div class="accessory_card_img_wrapper">
+                                <a href="#">
+                                    <div class="accessory_card_img mt-2"
+                                        style="background-image: url('./image/black_bracelet.webp');">
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="accessory_text">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <a href="#" class="for_gray">اکسسوری</a>
+                                </div>
+                                <h6>دستبند چرم</h6>
+                                <span class="accessory_card_price">2,500,000 تومان</span>
+                            </div>
+                        </div>
+                        <div class="accessory_card">
+                            <div class="accessory_card_img_wrapper">
+                                <a href="#">
+                                    <div class="accessory_card_img mt-2"
+                                        style="background-image: url('./image/black_Cufflinks.webp');">
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="accessory_text">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <a href="#" class="for_gray">اکسسوری</a>
+                                </div>
+                                <h6> دکمه سر آستین</h6>
+                                <span class="accessory_card_price">3,000,000 تومان</span>
+                            </div>
+                        </div>
+                        <div class="accessory_card">
+                            <div class="accessory_card_img_wrapper">
+                                <a href="#">
+                                    <div class="accessory_card_img mt-2"
+                                        style="background-image: url('./image/black_tie.webp');">
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="accessory_text">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <a href="#" class="for_gray">اکسسوری</a>
+                                </div>
+                                <h6>کراوات</h6>
+                                <span class="accessory_card_price">3,500,000 تومان</span>
+                            </div>
+                        </div>
+                        <div class="accessory_card">
+                            <div class="accessory_card_img_wrapper">
+                                <a href="#">
+                                    <div class="accessory_card_img mt-2"
+                                        style="background-image: url('./image/black_watch.jpg');">
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="accessory_text">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <a href="#" class="for_gray">اکسسوری</a>
+                                </div>
+                                <h6>ساعت</h6>
+                                <span class="accessory_card_price">8,000,000 تومان</span>
+                            </div>
+                        </div>
+                        <div class="accessory_card">
+                            <div class="accessory_card_img_wrapper">
+                                <a href="#">
+                                    <div class="accessory_card_img mt-2"
+                                        style="background-image: url('./image/black_cap.webp');">
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="accessory_text">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <a href="#" class="for_gray">اکسسوری</a>
+                                </div>
+                                <h6>کلاه کپ</h6>
+                                <span class="accessory_card_price">2,000,000 تومان</span>
+                            </div>
+                        </div>
+                        <div class="accessory_card">
+                            <div class="accessory_card_img_wrapper">
+                                <a href="#">
+                                    <div class="accessory_card_img mt-2"
+                                        style="background-image: url('./image/black_suspenders.webp');">
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="accessory_text">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <a href="#" class="for_gray">اکسسوری</a>
+                                </div>
+                                <h6>ساسپندر</h6>
+                                <span class="accessory_card_price">1,700,000 تومان</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- BLOG SECTION -->
+    <section id="blogs">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h3 class="text-center">آخرین مطالب وبلاگ</h3>
+                </div>
+                <div class="col-12">
+                    <div class="owl-carousel owl-theme">
+                        <div class="blog_card">
+                            <div class="blog_card_img_wrapper">
+                                <a href="#">
+                                    <div class="blog_card_img mt-2"
+                                        style="background-image: url('./image/blog_07.jpg');">
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="blog_text">
+                                <div class="text-center span_style">
+                                    <span>توسط مدیر</span>
+                                    <span>زمستان 1403</span>
+                                </div>
+                                <p>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ </p>
+                            </div>
+                        </div>
+                        <div class="blog_card">
+                            <div class="blog_card_img_wrapper">
+                                <a href="#">
+                                    <div class="blog_card_img mt-2"
+                                        style="background-image: url('./image/blog_08.jpg');">
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="blog_text">
+                                <div class="text-center span_style">
+                                    <span>توسط مدیر</span>
+                                    <span>زمستان 1403</span>
+                                </div>
+                                <p>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ </p>
+                            </div>
+                        </div>
+                        <div class="blog_card">
+                            <div class="blog_card_img_wrapper">
+                                <a href="#">
+                                    <div class="blog_card_img mt-2"
+                                        style="background-image: url('./image/blog_03.jpg');">
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="blog_text">
+                                <div class="text-center span_style">
+                                    <span>توسط مدیر</span>
+                                    <span>زمستان 1403</span>
+                                </div>
+                                <p>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ </p>
+                            </div>
+                        </div>
+                        <div class="blog_card">
+                            <div class="blog_card_img_wrapper">
+                                <a href="#">
+                                    <div class="blog_card_img mt-2"
+                                        style="background-image: url('./image/blog_01.jpg');">
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="blog_text">
+                                <div class="text-center span_style">
+                                    <span>توسط مدیر</span>
+                                    <span>زمستان 1403</span>
+                                </div>
+                                <p>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ </p>
+                            </div>
+                        </div>
+                        <div class="blog_card">
+                            <div class="blog_card_img_wrapper">
+                                <a href="#">
+                                    <div class="blog_card_img mt-2"
+                                        style="background-image: url('./image/blog_05.jpg');">
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="blog_text">
+                                <div class="text-center span_style">
+                                    <span>توسط مدیر</span>
+                                    <span>زمستان 1403</span>
+                                </div>
+                                <p>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ </p>
+                            </div>
+                        </div>
+                        <div class="blog_card">
+                            <div class="blog_card_img_wrapper">
+                                <a href="#">
+                                    <div class="blog_card_img mt-2"
+                                        style="background-image: url('./image/blog_04.jpg');">
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="blog_text">
+                                <div class="text-center span_style">
+                                    <span>توسط مدیر</span>
+                                    <span>زمستان 1403</span>
+                                </div>
+                                <p>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ </p>
+                            </div>
+                        </div>
+                        <div class="blog_card">
+                            <div class="blog_card_img_wrapper">
+                                <a href="#">
+                                    <div class="blog_card_img mt-2"
+                                        style="background-image: url('./image/blog_06.jpg');">
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="blog_text">
+                                <div class="text-center span_style">
+                                    <span>توسط مدیر</span>
+                                    <span>زمستان 1403</span>
+                                </div>
+                                <p>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ </p>
+                            </div>
+                        </div>
+                        <div class="blog_card">
+                            <div class="blog_card_img_wrapper">
+                                <a href="#">
+                                    <div class="blog_card_img mt-2"
+                                        style="background-image: url('./image/blog_04.jpg');">
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="blog_text">
+                                <div class="text-center span_style">
+                                    <span>توسط مدیر</span>
+                                    <span>زمستان 1403</span>
+                                </div>
+                                <p>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- SERVICES -->
+    <section id="services">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-md-4 ">
+                    <div class="service_box">
+                        <i class="fa-solid fa-cart-flatbed-suitcase"></i>
+                        <div class="service_text ">
+                            <h3 class="text-center">ارسال سریع</h3>
+                            <span>ارسال سریع به تمام نقاط کشور</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="service_box">
+                        <i class="fa-solid fa-headset"></i>
+                        <div class="service_text">
+                            <h3 class="text-center">پشتیبانی تمام وقت</h3>
+                            <span>پشتیبانی آنلاین و تلفنی 24/7</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="service_box">
+                        <i class="fa-solid fa-award"></i>
+                        <div class="service_text">
+                            <h3 class="text-center">ضمانت اصالت کالا</h3>
+                            <span>ضمانت اصل بودن کالا و بازگشت و وجه</span>
+                        </div>
+                    </div>
+                </div>
+                <hr>
+            </div>
+        </div>
+
+    </section>
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer_top">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-3 col-sm-6">
+                        <div class="about">
+                            <a href="index.html">
+                                <img src="./image/logo.png" width="55px">
+                                <img src="./image/logo_hover2.png" width="55px">
+                            </a>
+                            <p>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک
+                                است. </p>
+                            <ul>
+                                <li>Email: example@email.com</li>
+                                <li>Tel: +98 123 456 78 90</li>
+                            </ul>
+                            <div>
+                                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                                <a href="#"><i class="fa-brands fa-square-instagram"></i></a>
+                                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                                <i class="fa-brands fa-pinterest"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 order-lg-1 order-2">
+                        <div class="row">
+                            <div class="col-4">
+                                <div class="footer_vertical_list">
+                                    <h5>شرکت </h5>
+                                    <ul class="pe-0">
+                                        <li><a href="">درباره ما</a></li>
+                                        <li><a href="">فرصت های شغلی</a></li>
+                                        <li><a href="">همکاران</a></li>
+                                        <li><a href="">وبلاگ</a></li>
+                                        <li><a href="">تماس با ما</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="footer_vertical_list">
+                                    <h5>فروشگاه </h5>
+                                    <ul class="pe-0">
+                                        <li><a href="">محصولات جدید</a></li>
+                                        <li><a href="">اکسسوری ها</a></li>
+                                        <li><a href="">پوشاک زنانه</a></li>
+                                        <li><a href="">پوشاک مردانه</a></li>
+                                        <li><a href="">تمام محصولات</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="footer_vertical_list">
+                                    <h5>راهنما </h5>
+                                    <ul class="pe-0 ps-1">
+                                        <li><a href="">خدمات مشتری</a></li>
+                                        <li><a href="">حساب کاربری من</a></li>
+                                        <li><a href="">آدرس فروشگاه</a></li>
+                                        <li><a href="">قوانین و حریم خصوصی</a></li>
+                                        <li><a href="">کارت هدیه</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-sm-6 order-lg-2 order-1">
+                        <div class="subscribe">
+                            <h5>با خبر شوید</h5>
+                            <p>لورم ایپسوم متن ساختگی با تولید سادگی</p>
+                            <div class="input-group input-group-sm mb-3">
+                                <input type="text" class="form-control" placeholder="ایمیل خود را بنویسید"
+                                    aria-label="ایمیل خود را بنویسید" aria-describedby="button-addon2">
+                                <button class="btn" type="button" id="button-addon2">ارسال</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <div class="container">
+                <div class="row">
+                    <hr>
+                    <div class="col-4">
+                        <i class="fa-regular fa-copyright"></i>
+                        <span> تمامی حقوق سایت محفوظ است</span>
+                    </div>
+                    <div class="col-8">
+                        <div class="change_value d-flex justify-content-end ">
+                            <div>
+                                <span> واحد پول </span>
+                                <div class="btn-group dropup">
+                                    <button type="button" class="btn dropdown-toggle" data-bs-toggle="dropdown"
+                                        aria-expanded="false">
+                                        تومان
+                                    </button>
+                                    <ul class="dropdown-menu">
+                                        <!-- Dropdown menu links -->
+                                        <li class="pe-2">تومان</li>
+                                        <li>
+                                            <hr class="dropdown-divider m-2">
+                                        </li>
+                                        <li class="pe-2">دلار</li>
+                                        <li>
+                                            <hr class="dropdown-divider m-2">
+                                        </li>
+                                        <li class="pe-2">یورو</li>
+                                        <li>
+                                            <hr class="dropdown-divider m-2">
+                                        </li>
+                                        <li class="pe-2">ریال</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div>
+                                <span> زبان سایت</span>
+                                <div class="btn-group dropup  ">
+                                    <button type="button" class="btn dropdown-toggle" data-bs-toggle="dropdown"
+                                        aria-expanded="false">
+                                        فارسی
+                                    </button>
+                                    <ul class="dropdown-menu about hide-sm">
+                                        <!-- Dropdown menu links -->
+                                        <li class="pe-2">فارسی</li>
+                                        <li>
+                                            <hr class="dropdown-divider m-2">
+                                        </li>
+                                        <li class="pe-2">انگلیسی</li>
+                                        <li>
+                                            <hr class="dropdown-divider m-2">
+                                        </li>
+                                        <li class="pe-2">آلمانی</li>
+                                        <li>
+                                            <hr class="dropdown-divider m-2">
+                                        </li>
+                                        <li class="pe-2">عربی</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://code.jquery.com/jquery-3.7.1.slim.min.js"
+        integrity="sha256-kmHvs0B+OpCW5GVHUNjv9rOmY0IvSIRcf7zGUDTDQM8=" crossorigin="anonymous"></script>
+    <script type="text/javascript" src="./Js/bootstrap.bundle.min.js"></script>
+    <script src="./Js/owl.carousel.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $("#accesories .owl-carousel").owlCarousel({
+                loop: true,
+                rtl: true,
+                dots: true,
+                margin: 20,
+                dotsEach: 2,
+                responsiveClass: true,
+                responsive: {
+                    0: {
+                        items: 1,
+                        dots: true,
+                        nav: false,
+                        loop: true
+
+                    },
+                    600: {
+                        items: 2,
+                        dots: true,
+                        nav: false,
+                        loop: true
+                    },
+                    800: {
+                        items: 3,
+                        dots: true,
+                        nav: true,
+                        loop: true
+                    },
+                    1000: {
+                        items: 5,
+                        dots: true,
+                        nav: true,
+                        loop: true
+                    }
+                }
+            });
+        });
+    </script>
+    <script>
+        $(document).ready(function () {
+            $("#blogs .owl-carousel").owlCarousel({
+                loop: true,
+                rtl: true,
+                dots: true,
+                margin: 20,
+                dotsEach: 2,
+                responsiveClass: true,
+                responsive: {
+                    0: {
+                        items: 1,
+                        dots: true,
+                        nav: false,
+                        loop: true
+
+                    },
+                    600: {
+                        items: 2,
+                        dots: true,
+                        nav: false,
+                        loop: true
+                    },
+                    1000: {
+                        items: 4,
+                        dots: true,
+                        nav: false,
+                        loop: true
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
